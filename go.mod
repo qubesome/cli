@@ -8,7 +8,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/qubesome/libudev v0.0.2
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/urfave/cli/v3 v3.16.0
 	github.com/vishvananda/netlink v1.3.1
 	github.com/zalando/go-keyring v0.2.9
 	go.yaml.in/yaml/v4 v4.0.0
